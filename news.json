@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Breakable tiles on every stair",
+   "text": "Tiles now cover every stair in the church. A bullet breaks one tile at a time, and the pieces stay where they fall.",
+   "image": "img/01.jpg",
+   "link": "https://store.steampowered.com/app/2376000/"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Snakes guard the tombs",
+   "text": "A snake coils around each tomb. Shoot it and it charges you. Only the spin slice can cut it in two.",
+   "image": "img/02.jpg",
+   "link": "https://store.steampowered.com/app/2376000/"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "The pools move again",
+   "text": "Waves and foam are back in every pool. Bots now climb the walls around the water.",
+   "image": "img/03.jpg",
+   "link": "https://store.steampowered.com/app/2376000/"
+  }
+ ]
+}
