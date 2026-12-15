@@ -1,24 +1,35 @@
 {
  "items": [
   {
+   "date": "2026-12-15",
+   "title": "A snake in the pool",
+   "text": "The smallest pool now has its own snake.",
+   "image": "img/2026-12-15-snake.jpg",
+   "details": "It wanders slowly under the water and stays inside the pool. Every snake now moves at half speed in water, so you have a moment to get away.",
+   "link": "https://store.steampowered.com/app/2376000/"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Softer, brighter light",
+   "text": "The church is lighter, and the shadows are softer.",
+   "image": "img/2026-12-15-light.jpg",
+   "details": "More light now comes from the sky and bounces off the walls. Dark corners are easier to see, and shadow edges are softer.",
+   "link": "https://store.steampowered.com/app/2376000/"
+  },
+  {
    "date": "2026-12-14",
-   "title": "Breakable tiles on every stair",
-   "text": "Tiles now cover every stair in the church. A bullet breaks one tile at a time, and the pieces stay where they fall.",
-   "image": "img/01.jpg",
+   "title": "Tiles on every stair",
+   "text": "Every stair in the church is now covered in breakable tiles.",
+   "image": "img/2026-12-14-tiles.jpg",
+   "details": "A bullet breaks one tile at a time. The broken pieces rest on the steps where they fall, and shots now reach the steps too.",
    "link": "https://store.steampowered.com/app/2376000/"
   },
   {
    "date": "2026-12-09",
    "title": "Snakes guard the tombs",
-   "text": "A snake coils around each tomb. Shoot it and it charges you. Only the spin slice can cut it in two.",
-   "image": "img/02.jpg",
-   "link": "https://store.steampowered.com/app/2376000/"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "The pools move again",
-   "text": "Waves and foam are back in every pool. Bots now climb the walls around the water.",
-   "image": "img/03.jpg",
+   "text": "A snake coils around each tomb.",
+   "image": "img/2026-12-09-guardian.jpg",
+   "details": "Shoot it and it charges you. Only the spin slice can cut it in two. Other players now see every bite as it happens.",
    "link": "https://store.steampowered.com/app/2376000/"
   }
  ]
