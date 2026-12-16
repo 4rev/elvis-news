@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-16",
+   "title": "A new intro",
+   "text": "The game now opens with a new particle intro instead of the old startup movie.",
+   "details": "First you see \"Pierogi3 presents\". The picture rewinds, and then \"bulb fiction\" appears. Two piano strokes play under it. The title holds for 5 seconds before it fades to the menu, and the whole intro takes 17 seconds.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-16.jpg"
+  },
+  {
    "date": "2026-12-15",
    "title": "A snake in the pool",
    "text": "The smallest pool now has its own snake.",
