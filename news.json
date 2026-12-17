@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-17",
+   "title": "Feet that match your speed",
+   "text": "Your legs now step at the speed you move, in every direction, when you walk slowly, crouch or aim.",
+   "details": "Before, the crouch walk played at one pace at every speed, so the feet slid on the floor. Now crouching, aiming and slow walks step at your real speed in all directions. Walking backwards while aiming no longer moves the feet twice as fast as the body. When you start to run, the first push-off now switches to matching steps sooner.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-17.jpg"
+  },
+  {
    "date": "2026-12-16",
    "title": "A new intro",
    "text": "The game now opens with a new particle intro instead of the old startup movie.",
@@ -31,14 +40,6 @@
    "text": "Every stair in the church is now covered in breakable tiles.",
    "image": "img/2026-12-14-tiles.jpg",
    "details": "A bullet breaks one tile at a time. The broken pieces rest on the steps where they fall, and shots now reach the steps too.",
-   "link": "https://store.steampowered.com/app/2376000/"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Snakes guard the tombs",
-   "text": "A snake coils around each tomb.",
-   "image": "img/2026-12-09-guardian.jpg",
-   "details": "Shoot it and it charges you. Only the spin slice can cut it in two. Other players now see every bite as it happens.",
    "link": "https://store.steampowered.com/app/2376000/"
   }
  ]
