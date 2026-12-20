@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-20",
+   "title": "Only the blade kills a snake",
+   "text": "Shoot a snake, even in the head, and it can split into two living snakes.",
+   "details": "Shots no longer kill snakes. To kill one, cut through its head with the blade. A cut a little behind the head, in the first quarter of the body, splits the snake in two. If you cut further back, the snake stays whole and charges at you.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-20.jpg"
+  },
+  {
    "date": "2026-12-17",
    "title": "Feet that match your speed",
    "text": "Your legs now step at the speed you move, in every direction, when you walk slowly, crouch or aim.",
@@ -32,14 +41,6 @@
    "text": "The church light is back to its designed look.",
    "image": "img/2026-12-15-light3.jpg",
    "details": "Cool blue tones, real shading on the walls and clear reflections in the water. The bright menu sky no longer floods the rooms during a match.",
-   "link": "https://store.steampowered.com/app/2376000/"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Tiles on every stair",
-   "text": "Every stair in the church is now covered in breakable tiles.",
-   "image": "img/2026-12-14-tiles.jpg",
-   "details": "A bullet breaks one tile at a time. The broken pieces rest on the steps where they fall, and shots now reach the steps too.",
    "link": "https://store.steampowered.com/app/2376000/"
   }
  ]
