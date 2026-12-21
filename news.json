@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-21",
+   "title": "Blasts break cracked walls",
+   "text": "A blast at the end of a fully cracked wall now breaks it, and tiled doorways stand straight.",
+   "details": "Before, a rocket at the end of a wall did nothing if every tile on that wall was already cracked. Now the tile at the blast breaks, the same as on a whole wall. Tiled doorways with a round top also look right again. Their straight sides stand upright and no longer tilt into the curve.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-21.jpg"
+  },
+  {
    "date": "2026-12-20",
    "title": "Only the blade kills a snake",
    "text": "Shoot a snake, even in the head, and it can split into two living snakes.",
@@ -33,14 +42,6 @@
    "text": "The smallest pool now has its own snake.",
    "image": "img/2026-12-15-snake.jpg",
    "details": "It wanders slowly under the water and stays inside the pool. Every snake now moves at half speed in water, so you have a moment to get away.",
-   "link": "https://store.steampowered.com/app/2376000/"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "New light in the church",
-   "text": "The church light is back to its designed look.",
-   "image": "img/2026-12-15-light3.jpg",
-   "details": "Cool blue tones, real shading on the walls and clear reflections in the water. The bright menu sky no longer floods the rooms during a match.",
    "link": "https://store.steampowered.com/app/2376000/"
   }
  ]
