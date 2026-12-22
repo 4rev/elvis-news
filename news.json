@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-22",
+   "title": "Dark snakes with folding fangs",
+   "text": "Snakes are now dark with light bands, and their heads have a new, detailed mouth.",
+   "details": "Snakes used to have a light body with dark markings. Now the body and head are dark, and the bands and side blotches are light. The gold and the belly look the same as before. The flat mouth is gone. The fangs lie back while the mouth is shut and stand up when the jaw opens.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-22.jpg"
+  },
+  {
    "date": "2026-12-21",
    "title": "Blasts break cracked walls",
    "text": "A blast at the end of a fully cracked wall now breaks it, and tiled doorways stand straight.",
@@ -35,14 +44,6 @@
    "link": "https://store.steampowered.com/app/2376000/",
    "by": "nightly",
    "image": "img/2026-12-16.jpg"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "A snake in the pool",
-   "text": "The smallest pool now has its own snake.",
-   "image": "img/2026-12-15-snake.jpg",
-   "details": "It wanders slowly under the water and stays inside the pool. Every snake now moves at half speed in water, so you have a moment to get away.",
-   "link": "https://store.steampowered.com/app/2376000/"
   }
  ]
 }
