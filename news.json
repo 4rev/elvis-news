@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-24",
+   "title": "A new body: the Automaton",
+   "text": "The Automaton is the new default character, and Settings now has volume and field of view.",
+   "details": "You now play as the Automaton. The Classic body is still there, and you can choose it in Settings. Settings also has two new sliders, one for volume and one for field of view. Cracked tiles now drop only small debris, and big flat pieces fall only at heavy damage. Shoes no longer sink into the floor.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-24.jpg"
+  },
+  {
    "date": "2026-12-22",
    "title": "Dark snakes with folding fangs",
    "text": "Snakes are now dark with light bands, and their heads have a new, detailed mouth.",
@@ -35,15 +44,6 @@
    "link": "https://store.steampowered.com/app/2376000/",
    "by": "nightly",
    "image": "img/2026-12-17.jpg"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "A new intro",
-   "text": "The game now opens with a new particle intro instead of the old startup movie.",
-   "details": "First you see \"Pierogi3 presents\". The picture rewinds, and then \"bulb fiction\" appears. Two piano strokes play under it. The title holds for 5 seconds before it fades to the menu, and the whole intro takes 17 seconds.",
-   "link": "https://store.steampowered.com/app/2376000/",
-   "by": "nightly",
-   "image": "img/2026-12-16.jpg"
   }
  ]
 }
