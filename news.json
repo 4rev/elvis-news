@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-25",
+   "title": "Snakes move more smoothly",
+   "text": "Snakes now start and stop each move softly, and their heads no longer flip around in one frame.",
+   "details": "Before, a snake's head could go from still to full speed in an instant. Now the head and body ease into each move. A snake coming back to its tomb turns around in a curve, not on the spot. When you come close to a tomb snake, it rises first, then pulls its neck back into an S. If you hide, it keeps watching the place where it last saw you for a short time.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-25.jpg"
+  },
+  {
    "date": "2026-12-24",
    "title": "A new body: the Automaton",
    "text": "The Automaton is the new default character, and Settings now has volume and field of view.",
@@ -35,15 +44,6 @@
    "link": "https://store.steampowered.com/app/2376000/",
    "by": "nightly",
    "image": "img/2026-12-20.jpg"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Feet that match your speed",
-   "text": "Your legs now step at the speed you move, in every direction, when you walk slowly, crouch or aim.",
-   "details": "Before, the crouch walk played at one pace at every speed, so the feet slid on the floor. Now crouching, aiming and slow walks step at your real speed in all directions. Walking backwards while aiming no longer moves the feet twice as fast as the body. When you start to run, the first push-off now switches to matching steps sooner.",
-   "link": "https://store.steampowered.com/app/2376000/",
-   "by": "nightly",
-   "image": "img/2026-12-17.jpg"
   }
  ]
 }
