@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-26",
+   "title": "Set how dangerous the snakes are",
+   "text": "Settings now has a snake difficulty. Snakes bite when they touch you, and deaths look different.",
+   "details": "You can now choose the snake difficulty in Settings. A snake's bite now lands when the snake touches you, and its strike is improved. The death effect is new too: the body breaks into glowing plates, and pieces drop off while it falls. The Church now has rooms with small pools deep under its floor, and bots can walk down there to get the diamond.",
+   "link": "https://store.steampowered.com/app/2376000/",
+   "by": "nightly",
+   "image": "img/2026-12-26.jpg"
+  },
+  {
    "date": "2026-12-25",
    "title": "Snakes move more smoothly",
    "text": "Snakes now start and stop each move softly, and their heads no longer flip around in one frame.",
@@ -35,15 +44,6 @@
    "link": "https://store.steampowered.com/app/2376000/",
    "by": "nightly",
    "image": "img/2026-12-21.jpg"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Only the blade kills a snake",
-   "text": "Shoot a snake, even in the head, and it can split into two living snakes.",
-   "details": "Shots no longer kill snakes. To kill one, cut through its head with the blade. A cut a little behind the head, in the first quarter of the body, splits the snake in two. If you cut further back, the snake stays whole and charges at you.",
-   "link": "https://store.steampowered.com/app/2376000/",
-   "by": "nightly",
-   "image": "img/2026-12-20.jpg"
   }
  ]
 }
